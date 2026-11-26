@@ -7,4 +7,4 @@ jobs:
       - name: Demo pipeline
         run: echo "this is demo pipeline"
       - name: check user details
-        run : "github user :${{github.actor}}
+        run : "github user :${{github.actor}}"
