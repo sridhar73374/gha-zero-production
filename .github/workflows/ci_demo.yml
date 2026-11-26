@@ -8,6 +8,5 @@ jobs:
     steps:
       - name: Demo pipeline
         run: echo "this is demo pipeline"
-
       - name: Check user details
-        run: echo "GitHub user: ${{ github.actor }}"
+        run: 'echo "GitHub user: ${{ github.actor}}"'
